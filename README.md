@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi there, I'm Roshan Bharti 👋
 
-<!--
-**roshanbharti-25/roshanbharti-25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Data Analyst with a B.Com (Computer Applications) background from Indore, India. I specialize in turning raw, messy datasets into clear, actionable business insights.
 
-Here are some ideas to get you started:
+🛠️ Tech Stack & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Data Analysis & Querying: SQL, Python (Pandas, NumPy)
+• Spreadsheets & Reporting: Advanced Excel (Pivot Tables, VLOOKUP, Power Query)
+• Data Visualization: Power BI, Tableau
+
+📊 What I Do
+
+• Clean and transform complex datasets for accurate reporting
+• Write optimized SQL queries to extract key business metrics
+• Build interactive KPI dashboards to support data-driven decisions
+
+📫 Connect With Me
+
+• LinkedIn: linkedin.com/in/roshanbharti-data
+• Email: roshanbharti1225@gmail.com
