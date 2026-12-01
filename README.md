@@ -16,6 +16,6 @@ I am a **Data Analyst** with a **B.Com (Computer Applications)** background from
 
 **📫 Connect With Me**
 
-**• LinkedIn:** linkedin.com/in/roshanbharti-data
+**• LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
 
 **• Email:** roshanbharti1225@gmail.com
